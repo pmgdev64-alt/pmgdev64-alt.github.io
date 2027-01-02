@@ -1,10 +1,11 @@
 vn.pmgteam.renderaura.asset
 vn.pmgteam.renderaura.core
+vn.pmgteam.renderaura.game
 vn.pmgteam.renderaura.gui
 vn.pmgteam.renderaura.input
-vn.pmgteam.renderaura.main
 vn.pmgteam.renderaura.media
 vn.pmgteam.renderaura.object
+vn.pmgteam.renderaura.object.mmd
 vn.pmgteam.renderaura.physics
 vn.pmgteam.renderaura.render
 vn.pmgteam.renderaura.render.rsl
